@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "p4czkomat",
+  "version": "1.0.0",
+  "name": "P4czkomat Rynek",
+  "description": "Podświetla okazje na rynku. Nie klika i nie kupuje.",
+  "icon": "assets/p4czkomat/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.p4czkomat.P4czkomat"] },
+  "mixins": ["p4czkomat.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.10", "minecraft": ">=1.21.4 <=1.21.11", "fabric-api": "*" }
+}

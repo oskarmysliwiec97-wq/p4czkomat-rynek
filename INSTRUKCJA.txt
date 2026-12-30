@@ -1,0 +1,13 @@
+P4CZKOMAT RYNEK
+
+1. Zainstaluj Javę 21 (JDK) i IntelliJ IDEA.
+2. Rozpakuj ZIP i otwórz folder w IntelliJ. Poczekaj, aż Gradle wszystko pobierze.
+3. Panel Gradle > Tasks > build > build.
+4. Plik build/libs/p4czkomat-rynek-1.0.0.jar (nie "-sources") wrzuć do .minecraft/mods
+   razem z Fabric API dla swojej wersji gry.
+5. Uruchom grę i otwórz /ah. Ceny ustawisz w .minecraft/config/p4czkomat.json.
+   Możesz też wpisać w grze /p4 i ustawić wszystko w oknie.
+
+Projekt buduje się pod 1.21.4. Ten sam jar powinien działać do 1.21.11,
+ale nie zostało to sprawdzone.
+Sprawdź w regulaminie serwera, czy takie mody są dozwolone.
